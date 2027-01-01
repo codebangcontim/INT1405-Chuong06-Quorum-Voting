@@ -1,0 +1,39 @@
+{
+  "cluster_scenarios": [
+    {
+      "name": "Read-Heavy Configuration (Fast Reads)",
+      "N": 5,
+      "NR": 1,
+      "NW": 5,
+      "expected_valid": true
+    },
+    {
+      "name": "Balanced Majority Quorum",
+      "N": 5,
+      "NR": 3,
+      "NW": 3,
+      "expected_valid": true
+    },
+    {
+      "name": "Write-Tolerant High-Scale Cluster",
+      "N": 7,
+      "NR": 3,
+      "NW": 5,
+      "expected_valid": true
+    },
+    {
+      "name": "INVALID Non-Overlapping Quorum (Stale Read & Split-Brain Hazard)",
+      "N": 5,
+      "NR": 2,
+      "NW": 2,
+      "expected_valid": false
+    },
+    {
+      "name": "INVALID Split-Brain Write Quorum (Rule 2 Violation)",
+      "N": 6,
+      "NR": 4,
+      "NW": 3,
+      "expected_valid": false
+    }
+  ]
+}
